@@ -3,3 +3,5 @@ Initial text before merging features
 This is the text for feature 1
 
 This is the text for feature 2
+
+This is the text for main feature 1
