@@ -5,3 +5,5 @@ This is the text for feature 1
 This is the text for feature 2
 
 This is the text for rebase feature 1
+
+This is the text for rebase feature 2
