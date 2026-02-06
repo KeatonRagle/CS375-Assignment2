@@ -1,1 +1,3 @@
 Initial text before merging features
+
+This is the text for feature 1
